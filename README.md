@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hello! 👋 I'm Elan Ayman
 
-<!--
-**elanayman/elanayman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me 💻
+- Computer Science student
+- Currently learning OOP with Java and basics of Python
+- Excited to build projects and improve my coding skills
 
-Here are some ideas to get you started:
+## Skills 🛠️
+- Python, Java
+- Tools: VS Code, NetBeans, Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Goals 🎯
+- Complete my first coding projects
+- Explore AI, Data Science, Web Development
+
+## Connect with me 🌐
+- [LinkedIn](https://www.linkedin.com/in/elan-besri-8a79193a1)
+
+
